@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/sistema-doacao-fsjpii/static/css/main.155fb06d.css",
+    "main.js": "/sistema-doacao-fsjpii/static/js/main.ab23f97f.js",
+    "static/media/logo_fsjpii.jpg": "/sistema-doacao-fsjpii/static/media/logo_fsjpii.4f7382908b14b7073167.jpg",
+    "index.html": "/sistema-doacao-fsjpii/index.html",
+    "main.155fb06d.css.map": "/sistema-doacao-fsjpii/static/css/main.155fb06d.css.map",
+    "main.ab23f97f.js.map": "/sistema-doacao-fsjpii/static/js/main.ab23f97f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.155fb06d.css",
+    "static/js/main.ab23f97f.js"
+  ]
+}
