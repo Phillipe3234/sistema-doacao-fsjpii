@@ -1,0 +1,255 @@
+.register-wrapper {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow-y: auto;
+  padding: 20px;
+}
+
+.register-container {
+  width: 900px;
+  height: auto;
+  min-height: 600px;
+  background: var(--bg-card);
+  border-radius: 24px;
+  display: flex;
+  overflow: hidden;
+  box-shadow: 0 30px 80px var(--shadow-color);
+  position: relative;
+  z-index: 10;
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--border-color);
+}
+
+.register-left {
+  width: 50%;
+  padding: 40px;
+  color: var(--text-primary);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow-y: auto;
+}
+
+.register-left h1 {
+  font-size: 36px;
+  margin-bottom: 20px;
+  background: var(--accent-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  display: inline-block;
+}
+
+.register-left h1 span {
+  color: #8a2be2;
+  background: none;
+  -webkit-text-fill-color: #8a2be2;
+  color: #8a2be2;
+}
+
+.register-left .logo-below-title {
+  display: none;
+}
+
+.input-group {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.register-left label {
+  font-size: 13px;
+  margin-bottom: 6px;
+  color: var(--text-muted);
+  display: block;
+  font-weight: 500;
+}
+
+.register-left input {
+  background: var(--input-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 12px;
+  width: 100%;
+  color: var(--text-primary);
+  outline: none;
+  transition: all 0.3s ease;
+  font-size: 15px;
+}
+
+.register-left input:focus {
+  box-shadow: 0 0 0 3px rgba(138, 43, 226, 0.3);
+  border-color: #8a2be2;
+}
+
+.terms-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 15px 0 20px;
+  cursor: pointer;
+}
+
+.terms-checkbox input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #8a2be2;
+}
+
+.terms-checkbox span {
+  font-size: 13px;
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.btn-cadastrar {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+  background: var(--accent-gradient);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  min-height: 52px;
+}
+
+.btn-cadastrar:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(138, 43, 226, 0.4);
+}
+
+.btn-cadastrar:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.btn-cadastrar.loading .btn-text {
+  opacity: 0;
+}
+
+.btn-cadastrar.loading .spinner {
+  opacity: 1;
+}
+
+.btn-login {
+  width: 100%;
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  font-size: 14px;
+  text-align: center;
+  transition: all 0.3s ease;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+.btn-login:hover {
+  color: var(--text-primary);
+  text-decoration: underline;
+}
+
+.register-right {
+  width: 50%;
+  background: var(--bg-secondary);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-left: 1px solid var(--border-color);
+  padding: 40px;
+}
+
+.register-right img {
+  width: 220px;
+  margin-bottom: 20px;
+  filter: drop-shadow(0 0 20px rgba(138, 43, 226, 0.3));
+  animation: floatImage 6s ease-in-out infinite;
+}
+
+@keyframes floatImage {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.register-right p {
+  color: var(--text-muted);
+  letter-spacing: 2px;
+  font-size: 12px;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+@media (max-width: 900px) {
+  .register-wrapper {
+    align-items: flex-start;
+    padding-top: 40px;
+  }
+
+  .register-container {
+    width: 100%;
+    max-width: 500px;
+    flex-direction: column;
+  }
+
+  .register-left {
+    width: 100%;
+    padding: 40px 25px;
+  }
+
+  .register-left h1 {
+    font-size: 32px;
+    text-align: center;
+  }
+
+  .register-left .logo-below-title {
+    display: block;
+    text-align: center;
+    margin: 20px 0 25px;
+  }
+  
+  .register-left .logo-below-title img {
+    width: 140px;
+    margin-bottom: 10px;
+    animation: floatImage 6s ease-in-out infinite;
+  }
+  
+  .register-left .logo-below-title p {
+    color: var(--text-muted);
+    letter-spacing: 2px;
+    font-size: 10px;
+    text-transform: uppercase;
+  }
+
+  .register-right {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .register-left {
+    padding: 30px 20px;
+  }
+
+  .register-left h1 {
+    font-size: 28px;
+  }
+
+  .register-left input {
+    padding: 11px;
+  }
+
+  .btn-cadastrar {
+    padding: 14px;
+    min-height: 48px;
+  }
+}
